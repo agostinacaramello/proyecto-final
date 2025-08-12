@@ -1,7 +1,7 @@
 const Footer = () => {
   return (
-    <footer style={{ backgroundColor: "lightcoral" }}>
-      <p>Sitio desarrollado por <a href="https://www.linkedin.com/in/gabriel-alberini/" target="_blank">Gabriel Alberini</a></p>
+    <footer style={{ backgroundColor: "green" }}>
+      <p>Sitio desarrollado por <a href="https://www.linkedin.com/in/mar%C3%ADa-agostina-caramello-mart%C3%ADn-5a9083162/" target="_blank">María Agostina Caramello Martin</a></p>
     </footer>
   )
 }
